@@ -1,0 +1,21 @@
+[
+    {
+        "first_name": "Yaniv",
+        "last_name": "Rochlin",
+        "braude_email": "Yaniv.Rochlin@e.braude.ac.il",
+        "courses": [
+            "Intro to Cloud Computing"
+        ],
+        "interesting_link": "https://github.com/YanivR13",
+        "favorite_program": "Check3"
+    },
+    {
+        "first_name": "Example",
+        "last_name": "AnotherStudent",
+        "braude_email": "Example.AnotherStudent@e.braude.ac.il",
+        "courses": [
+            "Intro to Cloud Computing"
+        ],
+        "interesting_link": "https://example.com"
+    }
+]

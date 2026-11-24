@@ -1,0 +1,3 @@
+Yaniv|Rochlin|yaniv.rochlin@braude.ac.il|Operating Systems, Software Testing, Web Development|https://github.com|
+Eyal|Yaakubov|eyal.yaakubov@braude.ac.il|Algorithms, Linear Algebra, Continuous Probability|https://stackoverflow.com|
+Yaniv|Rochlin|yaniv.rochlin@braude.ac.il|Operating Systems, Software Testing, Web Development|https://github.com|Better Call Sol
